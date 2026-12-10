@@ -1,0 +1,11 @@
+# Positions to check every week. Edit freely.
+tickers: [AAPL, AMAT, AMD, AMZN, AXP, COST, DKNG, GOOG, LLY, MSFT, NOC, NVDA, ORCL]
+
+# Claude model used for the weekly news check (a current Sonnet model).
+model: claude-sonnet-5-5
+
+# How many web searches Claude may run per ticker.
+max_web_searches: 5
+
+# Label applied to the weekly GitHub issue; used to find and close last week's issue.
+issue_label: weekly-stock-report
