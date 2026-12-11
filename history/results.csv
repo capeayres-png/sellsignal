@@ -12,3 +12,16 @@ date,ticker,close,week_pct,sma50,sma200,a1,a1_type,a2,a3,b1,b2,b3,data_ok,news_o
 2026-12-10,NOC,573.97,-1.99,534.32,566.55,false,,false,false,false,false,false,true,true,OK
 2026-12-10,NVDA,125.57,-16.60,186.64,199.98,true,ONGOING,true,false,false,false,true,true,true,SELL SIGNAL
 2026-12-10,ORCL,96.76,-10.15,122.10,149.15,true,ONGOING,false,false,false,false,true,true,true,SELL SIGNAL
+2026-12-11,AAPL,338.65,-2.09,345.82,308.55,false,,false,true,false,false,false,true,true,WATCH
+2026-12-11,AMAT,309.87,-3.65,385.35,443.78,true,ONGOING,false,false,false,false,false,true,true,REVIEW
+2026-12-11,AMD,420.28,-6.84,511.69,445.81,true,NEW,false,false,false,false,false,true,true,REVIEW
+2026-12-11,AMZN,252.39,-0.84,256.49,248.63,false,,false,true,false,false,false,true,true,WATCH
+2026-12-11,AXP,300.52,-2.76,314.46,319.77,true,ONGOING,false,false,false,false,false,true,true,REVIEW
+2026-12-11,COST,1048.88,-5.08,1015.61,958.18,false,,false,false,false,false,false,true,true,OK
+2026-12-11,DKNG,16.54,-6.34,19.06,22.99,true,ONGOING,false,false,false,false,false,true,true,REVIEW
+2026-12-11,GOOG,264.80,-5.94,301.89,332.16,true,ONGOING,false,false,false,false,false,true,true,REVIEW
+2026-12-11,LLY,1374.86,-3.46,1332.25,1140.86,false,,false,false,false,false,false,true,true,OK
+2026-12-11,MSFT,439.91,-2.24,510.34,447.12,true,NEW,false,false,false,false,false,true,true,REVIEW
+2026-12-11,NOC,568.49,-3.12,536.09,565.89,false,,false,false,false,false,false,true,true,OK
+2026-12-11,NVDA,127.53,-8.13,184.58,199.70,true,ONGOING,false,false,false,false,true,true,true,SELL SIGNAL
+2026-12-11,ORCL,97.18,-0.35,121.29,148.90,true,ONGOING,false,false,false,false,false,true,true,REVIEW
